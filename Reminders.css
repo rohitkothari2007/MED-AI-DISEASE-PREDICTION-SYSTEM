@@ -1,0 +1,133 @@
+.main-content {
+
+  margin-left: 260px;
+  padding: 40px;
+
+}
+
+/* Title */
+
+.page-title {
+
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e293b;
+
+}
+
+.page-subtitle {
+
+  margin-top: 8px;
+  color: #64748b;
+
+}
+
+/* Add Card */
+
+.reminder-card {
+
+  margin-top: 25px;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+
+  display: flex;
+
+  gap: 15px;
+
+}
+
+.reminder-card input {
+
+  padding: 10px 12px;
+
+  border-radius: 8px;
+
+  border: 1px solid #e2e8f0;
+
+}
+
+/* Add Button */
+
+.add-btn {
+
+  background: #2563eb;
+
+  color: white;
+
+  padding: 10px 18px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+}
+
+.add-btn:hover {
+
+  background: #1e40af;
+
+}
+
+/* Reminder List */
+
+.reminder-list {
+
+  margin-top: 30px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+}
+
+.reminder-item {
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 14px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+/* Delete Button */
+
+.delete-btn {
+
+  background: #ef4444;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 14px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+}
+
+.delete-btn:hover {
+
+  background: #dc2626;
+
+}

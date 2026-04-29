@@ -1,0 +1,85 @@
+.main-content {
+
+  margin-left: 260px;
+
+  padding: 40px;
+
+}
+
+.page-title {
+
+  font-size: 32px;
+
+  font-weight: 700;
+
+  color: #1e293b;
+
+}
+
+.page-subtitle {
+
+  margin-top: 8px;
+
+  color: #64748b;
+
+}
+
+/* Stats Cards */
+
+.stats-cards {
+
+  margin-top: 25px;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+
+}
+
+.stat-card {
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+
+  text-align: center;
+
+}
+
+.stat-card h2 {
+
+  font-size: 28px;
+
+  color: #2563eb;
+
+}
+
+.stat-card p {
+
+  margin-top: 8px;
+
+  color: #64748b;
+
+}
+
+/* Chart */
+
+.chart-container {
+
+  margin-top: 40px;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+
+}

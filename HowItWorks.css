@@ -1,0 +1,107 @@
+/* Page Wrapper */
+
+.page-wrapper {
+
+  margin-left: 260px;
+
+  padding: 40px;
+
+}
+
+/* Title */
+
+.page-title {
+
+  font-size: 32px;
+
+  font-weight: 700;
+
+  color: #1e293b;
+
+}
+
+/* Subtitle */
+
+.page-subtitle {
+
+  margin-top: 10px;
+
+  color: #64748b;
+
+}
+
+/* Steps Grid */
+
+.steps-container {
+
+  margin-top: 30px;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+
+}
+
+/* Step Card */
+
+.step-card {
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+
+  position: relative;
+
+}
+
+/* Number Circle */
+
+.step-number {
+
+  position: absolute;
+
+  top: -10px;
+
+  left: -10px;
+
+  background: #2563eb;
+
+  color: white;
+
+  width: 32px;
+
+  height: 32px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-weight: bold;
+
+}
+
+/* Text */
+
+.step-card h3 {
+
+  margin-top: 10px;
+
+}
+
+.step-card p {
+
+  margin-top: 8px;
+
+  color: #64748b;
+
+}

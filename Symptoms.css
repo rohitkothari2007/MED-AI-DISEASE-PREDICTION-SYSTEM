@@ -1,0 +1,257 @@
+/* ===== MAIN PAGE LAYOUT ===== */
+
+.symptom-content {
+
+  margin-left: 260px; /* Sidebar width */
+
+  min-height: 100vh;
+
+  background: linear-gradient(
+    to right,
+    #f8fafc,
+    #e2e8f0
+  );
+
+  display: flex;
+
+  justify-content: center; /* CENTER horizontally */
+
+  align-items: flex-start;
+
+  padding-top: 80px;
+
+  padding-left: 40px; /* GAP from sidebar */
+
+  padding-right: 40px;
+
+}
+
+
+/* ===== CENTER WRAPPER ===== */
+
+.symptom-wrapper {
+
+  width: 100%;
+
+  max-width: 780px;
+
+  margin-left: 90px; /* pushes content right */
+
+  text-align: center;
+
+}
+
+
+/* ===== TITLES ===== */
+
+.page-title {
+
+  font-size: 34px;
+
+  font-weight: 700;
+
+  color: #1e293b;
+
+  margin-bottom: 10px;
+
+}
+
+.page-subtitle {
+
+  font-size: 16px;
+
+  color: #64748b;
+
+  margin-bottom: 35px;
+
+}
+
+
+/* ===== INPUT CARD ===== */
+
+.symptom-card {
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+
+  margin-top: 10px;
+
+}
+
+
+/* ===== TEXTAREA ===== */
+
+textarea {
+
+  width: 100%;
+
+  height: 130px;
+
+  padding: 16px;
+
+  border-radius: 12px;
+
+  border: 1px solid #cbd5e1;
+
+  font-size: 14px;
+
+  resize: none;
+
+}
+
+
+/* ===== BUTTON ===== */
+
+.predict-button {
+
+  margin-top: 20px;
+
+  width: 100%;
+
+  padding: 14px;
+
+  background: linear-gradient(
+    to right,
+    #2563eb,
+    #1d4ed8
+  );
+
+  color: white;
+
+  border: none;
+
+  border-radius: 12px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+
+}
+
+.predict-button:hover {
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(37,99,235,0.3);
+
+}
+
+
+/* ===== RESULT CARD ===== */
+
+.result-card {
+
+  margin-top: 30px;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+
+}
+
+.prediction-text {
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+  color: #16a34a;
+
+}
+
+
+/* ===== EXPLANATION CARD ===== */
+
+.explanation-card {
+
+  margin-top: 30px;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+
+  text-align: left;
+
+}
+
+.explanation-text {
+
+  font-size: 16px;
+
+  color: #334155;
+
+  line-height: 1.6;
+
+  margin-top: 10px;
+
+}
+
+
+
+/* ===== RECOMMENDATION ===== */
+
+.recommendation-card {
+
+  margin-top: 30px;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+
+  text-align: left;
+
+}
+
+.recommendation-card ul {
+
+  margin-top: 10px;
+
+}
+
+.recommendation-card li {
+
+  margin-bottom: 8px;
+
+}
+
+
+/* ===== DISCLAIMER ===== */
+
+.disclaimer-card {
+
+  margin-top: 30px;
+
+  padding: 20px;
+
+  border-radius: 14px;
+
+  background: #fff7ed;
+
+  color: #92400e;
+
+  font-size: 14px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+
+}
